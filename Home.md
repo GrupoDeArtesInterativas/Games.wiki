@@ -1,1 +1,1 @@
-# Bem vindo ao Wiki de Desenvlvimento de Games do Grupo de Artes Interativas!
+# Bem vindo ao Wiki de Desenvolvimento de Games do Grupo de Artes Interativas!
