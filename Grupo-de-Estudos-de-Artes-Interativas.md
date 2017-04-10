@@ -3,6 +3,7 @@ Bem vindo ao Grupo de Artes Interativas, aqui compilaremos links de tutoriais, c
 
 ### Desenvolvimento de games:
 [Canais Youtube pt-BR](https://github.com/GrupoDeArtesInterativas/gamedev/wiki/Canais-Youtube-pt-BR)
+
 [Canais Youtube EN](https://github.com/GrupoDeArtesInterativas/GameDev/wiki/Games:-Canais-Youtube-EN)
 
 ### Desenvolvimento de Dispositivos:
