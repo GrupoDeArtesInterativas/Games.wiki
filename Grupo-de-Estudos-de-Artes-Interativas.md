@@ -1,0 +1,5 @@
+
+Bem vindo ao Grupo de Artes Interativas, aqui compilaremos links de tutoriais, canais, blogs e conteúdo diverso relacionado a desenvolvimento de games e desenvolvimento de dispositivos com Arduino e Single Board Computers, qualquer membro pode adicionar conteúdo! 
+
+# Desenvolvimento de games:
+[Canais Youtube pt-BR](https://github.com/GrupoDeArtesInterativas/gamedev/wiki/Canais-Youtube-pt-BR)
