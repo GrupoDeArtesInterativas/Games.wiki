@@ -6,4 +6,6 @@ Bem vindo ao Grupo de estudos de Artes Interativas, aqui compilaremos links de t
 
 [Canais Youtube EN](https://github.com/GrupoDeArtesInterativas/GameDev/wiki/Games:-Canais-Youtube-EN)
 
+[Referências em Animação](https://github.com/GrupoDeArtesInterativas/GameDev/wiki/Games:-Refer%C3%AAncias-em-Anima%C3%A7%C3%A3o.)
+
 ### Desenvolvimento de Dispositivos:
