@@ -18,7 +18,7 @@ Canal | Conteúdo
 [gamkedo](http://gamkedo.com/) | Cursos de Game Dev.
 [gamkedo.community](http://gamkedo.community/) | Podcast com desenvolvedores, Game Dev.
 [gamkedo.club](http://gamkedo.club/) | Comunidade GameDev.
-[Game Acessibility Guidelines] | Guia para Game Design inclusivo.
+[Game Acessibility Guidelines](http://gameaccessibilityguidelines.com/) | Guia para Game Design inclusivo.
 [reddit de Game Dev](https://www.reddit.com/r/gamedev/) | Forum e Comunidade sobre Game Dev.
 [Creative Skil Set](http://creativeskillset.org/creative_industries/games) | Site com guias sobre a industria criativa, Game Dev.
 [Sonar Learning](http://www.sonarlearning.co.uk/) | Inumeros Cursos sobre Game Dev.
