@@ -3,7 +3,7 @@ Ctrl+F para procurar
 
 **Assuntos** : Game Dev, Arte Técnica, ;
 
-**Modelo** : Notícias, Artigos, Blog, Podcast, Forum, Comunidade;
+**Modelo** : Notícias, Artigos, Blog, Podcast, Forum, Comunidade, Cursos;
 
 
 Canal | Conteúdo
@@ -13,6 +13,7 @@ Canal | Conteúdo
 [Technical Artists](http://tech-artists.org/) | Comunidade e Forum de Arte Técnica.
 [Game Studies](http://gamestudies.org/1502/) | Artigos e pesquisa sobre games, Game Dev.
 [Hobby GameDev](http://www.hobbygamedev.com/) | Blog sobre Game Dev.
+[gamkedo](http://gamkedo.com/) | Cursos de Game Dev.
 [gamkedo.community](http://gamkedo.community/) | Podcast com desenvolvedores, Game Dev.
 [gamkedo.club](http://gamkedo.club/) | Comunidade GameDev.
 
