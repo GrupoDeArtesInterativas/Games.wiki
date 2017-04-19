@@ -5,7 +5,7 @@ Ctrl+F para procurar
 
 **Programação** : C#, C++, Python;
 
-**Arte** : Krita;
+**Arte** : Krita, Pintura;
 
 Canal | Conteudo
 ------|---------
@@ -17,7 +17,7 @@ Canal | Conteudo
 [Games as Literature](https://www.youtube.com/channel/UCvaUR_-uJQcu1-c4UfUtEmQ) | Narrativa (Storytelling) e Games como arte;
 [TotalBiscuit, The Cynical Brit](https://www.youtube.com/channel/UCy1Ms_5qBTawC-k7PVjHXKQ) | Criticas e análises;
 [DidYouKnowGaming?](https://www.youtube.com/channel/UCyS4xQE6DK4_p3qXQwJQAyA) | Curiosidades sobre o mundo dos games;
-[GDquest](https://www.youtube.com/channel/UCxboW7x0jZqFdvMdCFKTMsQ) | Arte, Krita, Construct 2, Godot;
+[GDquest](https://www.youtube.com/channel/UCxboW7x0jZqFdvMdCFKTMsQ) | Arte, Pintura, Krita, Construct 2, Godot;
 [Game Geek](https://www.youtube.com/channel/UCb-a_DDn5pAJNUGSdSwonmg/videos) | Unity, Construct 2, Game Maker, C++;
 [Jerementor](https://www.youtube.com/channel/UCQkYeiHm9URZsa7nugUg1lw/featured) | Construct 2;
 [ScirraVideos](https://www.youtube.com/channel/UCnhlhSmwFxGRbcbHvIV2SyQ) | Canal oficial da Scirra, criadora do Contruct 2;
@@ -41,6 +41,8 @@ Canal | Conteudo
 [Chayan Vinayak](https://www.youtube.com/channel/UCwtWCujRCWK9ba3f474sTOQ) | Shaders com Unity;
 [Godot Engine Resources](https://www.youtube.com/user/Link4ns) | Godot;
 [Kids Can Code](https://www.youtube.com/channel/UCNaPQ5uLX5iIEHUCLmfAgKg/featured) | Python, Pygame, Godot;
+[Sinix Design](https://www.youtube.com/user/sinixdesign) | Arte, Pintura;
+[FZD School](https://www.youtube.com/user/FZDSCHOOL) | Arte, Pintura;
 
 
 
