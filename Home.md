@@ -8,4 +8,6 @@ Bem vindo ao Grupo de estudos de Artes Interativas, aqui compilaremos links de t
 
 [Referências em Animação](https://github.com/GrupoDeArtesInterativas/GameDev/wiki/Games:-Refer%C3%AAncias-em-Anima%C3%A7%C3%A3o.)
 
+[Sites EN](https://github.com/GrupoDeArtesInterativas/Desenvolvimento-de-Games-e-Dispositivos/wiki/Games:-Blogs-e-Sites-EN)
+
 ### Desenvolvimento de Dispositivos:
