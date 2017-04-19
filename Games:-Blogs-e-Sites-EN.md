@@ -1,7 +1,7 @@
 ### Tags 
 Ctrl+F para procurar
 
-**Assuntos** : Game Dev, Arte Técnica, Gamificação, Game Design inclusivo, Audio;
+**Assuntos** : Game Dev, Arte Técnica, Gamificação, Game Design inclusivo, Audio, Arte;
 
 **Modelo** : Notícias, Artigos, Blog, Podcast, Forum, Comunidade, Cursos;
 
@@ -25,3 +25,4 @@ Canal | Conteúdo
 [Yukai Chou](http://yukaichou.com/tedxlausanne/) | Blog sobre Gamificação.
 [Indie DB](http://www.indiedb.com/) | Site e Comunidade de games independentes, [Lista](http://www.indiedb.com/engines) de engines.
 [Game Audio Academy](http://www.gameaudioacademy.com/) | Site com Artigos, Podcasts e Cursos de game Audio.
+[GD quest](http://www.gdquest.com/) | Arte, Tambem possui canal no youtube.
