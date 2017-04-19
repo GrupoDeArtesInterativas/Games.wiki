@@ -1,7 +1,7 @@
 ### Tags 
 Ctrl+F para procurar
 
-**Assuntos** : Game Dev, Arte Técnica, Gamificação, Game Design inclusivo, Audio, Arte;
+**Assuntos** : Game Dev, Arte Técnica, Gamificação, Game Design inclusivo, Audio, Arte, Level Design, Programação;
 
 **Modelo** : Notícias, Artigos, Blog, Podcast, Forum, Comunidade, Cursos;
 
@@ -26,3 +26,9 @@ Canal | Conteúdo
 [Indie DB](http://www.indiedb.com/) | Site e Comunidade de games independentes, [Lista](http://www.indiedb.com/engines) de engines.
 [Game Audio Academy](http://www.gameaudioacademy.com/) | Site com Artigos, Podcasts e Cursos de game Audio.
 [GD quest](http://www.gdquest.com/) | Arte, Tambem possui canal no youtube.
+[Bit Font Maker](http://www.pentacom.jp/pentacom/bitfontmaker2/gallery/) | Fontes Pixel disponíveis para download e uma plataforma para criar fontes.
+[World of Level Design](http://www.worldofleveldesign.com/) | Enorme conteudo sobre Level Design.
+[Making Video Game Trailers](http://www.kertgartner.com/making-entertaining-and-engaging-video-game-trailers/) | Como fazer Trailers de Games!
+[Code Academy](https://www.codecademy.com/pt/learn/all) | Aprenda Programação!
+[Develop Online](http://www.develop-online.net/) | Notícias, Artigos, Blog, etc, MUITA COISA.
+[ctrl500](http://ctrl500.com/) | Casos e Histórias de Game Dev.
