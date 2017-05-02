@@ -10,4 +10,6 @@ Bem vindo ao Grupo de estudos de Artes Interativas, aqui compilaremos links de t
 
 [Blogs e Sites EN](https://github.com/GrupoDeArtesInterativas/Desenvolvimento-de-Games-e-Dispositivos/wiki/Games:-Blogs-e-Sites-EN)
 
+[Blogs e Sites EN](https://github.com/GrupoDeArtesInterativas/Desenvolvimento-de-Games-e-Dispositivos/wiki/Games:-Blogs-e-Sites-pt-BR)
+
 ### Desenvolvimento de Dispositivos:
