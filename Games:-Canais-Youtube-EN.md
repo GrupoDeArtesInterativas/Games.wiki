@@ -43,6 +43,7 @@ Canal | Conteudo
 [Kids Can Code](https://www.youtube.com/channel/UCNaPQ5uLX5iIEHUCLmfAgKg/featured) | Python, Pygame, Godot;
 [Sinix Design](https://www.youtube.com/user/sinixdesign) | Arte, Pintura;
 [FZD School](https://www.youtube.com/user/FZDSCHOOL) | Arte, Pintura;
+[Today Tuts](https://www.youtube.com/user/TodaysTuts/featured) | Construct 2, Construct 3;
 
 
 
