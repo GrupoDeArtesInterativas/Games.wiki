@@ -1,7 +1,6 @@
 
-Bem vindo ao Grupo de estudos de Artes Interativas, aqui compilaremos links de tutoriais, canais, blogs e conteúdo diverso relacionado a desenvolvimento de games e desenvolvimento de dispositivos com Arduino e Single Board Computers, qualquer membro pode adicionar conteúdo! 
+# Bem vindo ao Grupo de estudos de Artes Interativas, aqui compilaremos links de tutoriais, canais, blogs e conteúdo diverso relacionado a desenvolvimento de games.
 
-### Desenvolvimento de games:
 [Canais Youtube pt-BR](https://github.com/GrupoDeArtesInterativas/gamedev/wiki/Canais-Youtube-pt-BR)
 
 [Canais Youtube EN](https://github.com/GrupoDeArtesInterativas/GameDev/wiki/Games:-Canais-Youtube-EN)
@@ -11,5 +10,3 @@ Bem vindo ao Grupo de estudos de Artes Interativas, aqui compilaremos links de t
 [Blogs e Sites EN](https://github.com/GrupoDeArtesInterativas/Desenvolvimento-de-Games-e-Dispositivos/wiki/Games:-Blogs-e-Sites-EN)
 
 [Blogs e Sites pt BR](https://github.com/GrupoDeArtesInterativas/Desenvolvimento-de-Games-e-Dispositivos/wiki/Games:-Blogs-e-Sites-pt-BR)
-
-### Desenvolvimento de Dispositivos:
