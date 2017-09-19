@@ -23,7 +23,7 @@ Canal | Conteudo
 [ScirraVideos](https://www.youtube.com/channel/UCnhlhSmwFxGRbcbHvIV2SyQ) | Canal oficial da Scirra, criadora do Contruct 2;
 [Shaun Spalding](https://www.youtube.com/user/999Greyfox) | Game Maker, Game Maker 2;
 [GucioDevs](https://www.youtube.com/channel/UC4MDTn6WkqvBfBW_4cFZp2g/featured) | Unity;
-[GameDev](https://www.youtube.com/channel/UC4MDTn6WkqvBfBW_4cFZp2g/featured) | Construct 2;
+[GameDev](https://www.youtube.com/channel/UCCR955dujboBxEN2VJlZwJw) | Construct 2;
 [Brackeys](https://www.youtube.com/channel/UCYbK_tjZ2OrIZFBvU6CCMiA) | Unity, Game Dev.;
 [inScope Studios](https://www.youtube.com/user/KnnthRA/featured) | Unity, C#;
 [Construct Tutorials - by CKenYoshida](https://www.youtube.com/channel/UCywFfjUCqQUV66WomOv1MDg) | Construct 2;
